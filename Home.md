@@ -1,1 +1,1 @@
-Sorry, we don't really have the time to set up wikis now. This's just a placeholder.
+Sorry, we don't really have the time to set up wikis now. This's just a placeholder. Before the home page officials announce a wiki release, this place will probably be littered with notes for internal use.
