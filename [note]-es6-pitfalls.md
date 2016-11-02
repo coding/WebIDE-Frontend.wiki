@@ -1,1 +1,1 @@
-`arguments` keyword variable behaves very differently in fat arrow function, no docs found yet, probably should avoid using it entirely.
+`arguments` variable in fat arrow function is _lexical_. [ref](http://exploringjs.com/es6/ch_arrow-functions.html)
