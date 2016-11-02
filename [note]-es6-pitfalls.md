@@ -1,0 +1,1 @@
+`arguments` keyword variable behaves very differently in fat arrow function, no docs found yet, probably should avoid using it entirely.
