@@ -48,7 +48,7 @@ interface TabStore {
   removeOtherTab(tabId: string): void
   // activate given tab and close others from tabGroup
 
-  // fixme: the name's misleading
+  // @fixme: the name's misleading
   removeAllTab(tabId: string): void
   // get the siblings of given tab and destroy them all
 
@@ -57,7 +57,7 @@ interface TabStore {
   createGroup(groupId?: string): void
   // new TabGroup({ id: groupId })
 
-  // fixme: not implement yet
+  // @fixme: not implement yet
   removeGroup(groupId?: string): void
 
 }
