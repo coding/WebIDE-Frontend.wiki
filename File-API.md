@@ -68,4 +68,5 @@ interface FileStore {
 
   removeNode(file: File): void
   // remove the file node from state.entities
+}
 ```
