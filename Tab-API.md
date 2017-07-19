@@ -1,3 +1,6 @@
+## Tab
+`Tab` is the data model for a tab view inside a pane.
+
 ```typescript
 interface Tab {
   title: string
@@ -35,9 +38,12 @@ interface Tab {
 
   destroy(): void
   // remove this tab by invoking `tabGroup.remove(this)` and delete it from state.tabs
-
 }
+```
 
+## TabStore
+`TabStore` is the manager to tab related business. It serves as an access point for all tab related data and actions.
+```typescript
 interface TabStore {
   createTab(tabProps): void
   // new Tab(tabProps)
@@ -57,9 +63,14 @@ interface TabStore {
   createGroup(groupId?: string): void
   // new TabGroup({ id: groupId })
 
-  // @fixme: not implement yet
-  removeGroup(groupId?: string): void
+  updateTab(tabProps: { id: string, ...others }): void
+  // update the tab with provide tabProps, id is required in tabProps
 
+  moveTabToGroup(tabId: string, groupId: string): void
+  // move tab to tabGroup
+
+  insertTabBefore(tabId: string, beforeTabId: string): void
+  // insert tab (by id) before another tab (by id)
 }
 
 ```
