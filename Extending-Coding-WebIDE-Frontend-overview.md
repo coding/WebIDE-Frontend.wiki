@@ -13,7 +13,7 @@ After you have set up the project using above instructions, you can use your fav
 
 To learn how to structure your application and use the our application architecture, read the our Architecture guide for more details.
 
-### install all the dependency use yarn (we recommend), it will get our latest CodingSDK.
+### install all the dependency use yarn (we recommend)
 ```yarn```
 
 ### set env for plugin development
