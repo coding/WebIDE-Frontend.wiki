@@ -13,6 +13,9 @@ interface NotificationProps {
 interface NotificationManager {
   private removeNotification (notifKey: string): void
   private addNotification (notification: NotificationProps): Function
+  // return a dismiss function, to dismiss the notification added by invoking this method.
+  // 下面都是这个 addNotification 函数预先绑定好 notification.type 的 alias
+
   // 普通类型通知
   info(message: string): Function
   info(notification: NotificationProps): Function
