@@ -1,5 +1,5 @@
 `Notification` 应该跟 `EventLog` 结合在一起，`EventLog` 应该有个 UI 界面。
-当前这个模块是基于 react-notifications 做的，要看看它的可扩展性如何，如果不行那就要自己做一个替代品。
+当前这个模块是基于 `react-notifications` 做的，要看看它的可扩展性如何，如果不行那就要自己做一个替代品。
 
 ```typescript
 interface NotificationProps {
